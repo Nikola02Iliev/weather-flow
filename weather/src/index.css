@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root{
+    --pale-lime: rgb(234, 239, 189);
+    --light-green-apple: rgb(201, 227, 172);
+    --moss-green: rgb(144, 190, 109);
+    --amber-orange: rgb(234, 144, 16);
+    --dark-olive-brown: rgb(55, 55, 31);
+
+    --text-shadow-welcome-title: 1px -1px 2px var(--pale-lime),
+    1px 1px 2px var(--pale-lime),
+    1px 1px 2px var(--pale-lime);
+
+    --text-shadow-welcome-para: 1px -1px 2px var(--dark-olive-brown),
+    1px 1px 2px var(--dark-olive-brown),
+    1px 1px 2px var(--dark-olive-brown);
+
+    --shadow-body: 0px 5px 20px var(--amber-orange); 
+}
+
+*{
+    font-family: "Inria Sans", sans-serif;
+}
+
+body{
+    background-color: rgb(55, 55, 31);
+}
